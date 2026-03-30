@@ -1,0 +1,2 @@
+# visual-indicator
+Ethical device
